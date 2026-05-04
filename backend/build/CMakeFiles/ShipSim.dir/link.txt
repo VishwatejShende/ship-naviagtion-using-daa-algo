@@ -1,0 +1,1 @@
+C:\Users\VishwatejLOQ\emsdk\upstream\emscripten\em++.bat  -s WASM=1 -s USE_SDL=2 -s WASM=1 -s EXPORTED_FUNCTIONS=[_init_simulation,_update_simulation,_get_ship,_get_obstacles,_get_obstacle_count,_get_path,_get_path_count,_set_destination] -s EXPORTED_RUNTIME_METHODS=[ccall,cwrap,HEAPF32] @CMakeFiles\ShipSim.dir\objects1.rsp -o ShipSim.html
