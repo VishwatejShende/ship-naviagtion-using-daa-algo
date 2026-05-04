@@ -43,7 +43,7 @@ function waitForModule(): Promise<ShipSimModule> {
 
     const tryResolve = () => {
       if (resolved) return
-      if (window.Module && window.Module.cwrap && window.Module.HEAPF32) {
+      if (window.Module && window.Module.HEAPF32) {
         resolved = true
         resolve(window.Module)
       }

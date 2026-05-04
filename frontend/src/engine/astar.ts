@@ -295,7 +295,7 @@ function hasLineOfSight(
  * Greedy path smoothing: skip waypoints that are directly visible from
  * the current anchor. Produces fewer, longer segments.
  */
-function smoothPath(path: Vector[], obstacles: readonly Obstacle[]): Vector[] {
+function smoothPath(path: Vector[], _obstacles: readonly Obstacle[]): Vector[] {
   if (path.length <= 2) return path
   // Rebuild blocked map (already built, reuse _blocked).
   const result: Vector[] = [path[0]]

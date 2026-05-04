@@ -169,7 +169,6 @@ export function useSimulationCanvas(
             const shipPos = Vector.of(ship.x / width, ship.y / height)
             scene.ships[0].ship.position = shipPos
             scene.ships[0].ship.velocity = Vector.of(ship.vx / width, ship.vy / height)
-            scene.ships[0].ship.radius = ship.radius / minDim
             scene.ships[0].ship.pathHistory.push(shipPos)
             if (scene.ships[0].ship.pathHistory.length > 6000) {
               scene.ships[0].ship.pathHistory.splice(0, scene.ships[0].ship.pathHistory.length - 6000)

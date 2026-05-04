@@ -213,7 +213,6 @@ function drawAstarPath(
 function drawMetricsPanel(
   ctx: CanvasRenderingContext2D,
   width: number,
-  height: number,
   scene: SimulationScene,
 ): void {
   const panelW = 230
@@ -444,7 +443,7 @@ export function drawSimulationScene(
 
   // ── Comparison metrics panel ──────────────────────────────────────────────
   if (drawOptions.comparisonMode) {
-    drawMetricsPanel(ctx, width, height, scene)
+    drawMetricsPanel(ctx, width, scene)
   }
 
   ctx.restore()
